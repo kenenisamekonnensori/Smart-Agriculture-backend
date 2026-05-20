@@ -1,0 +1,4 @@
+.vercel
+config/serviceAccountKey.json
+.env
+node_modules/
